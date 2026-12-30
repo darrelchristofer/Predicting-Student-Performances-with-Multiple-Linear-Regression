@@ -1,5 +1,10 @@
 # Predicting Student Performances with Multiple Linear Regression
-EDA and Multiple Linear Regression on the Student Performance dataset (10,000 students) to predict a Performance Index from hours studied, previous scores, sleep, practice papers and extracurricular activities with Python, pandas, seaborn and scikit-learn. In this project, we will compare the use of different models, and pick the best model that can predict the best outcome.
+
+An end-to-end machine learning portfolio project predicting the Performance Index of 10,000 students from hours studied, previous scores, sleep, practice papers, and extracurricular activities.
+
+**Tools Used:** Python (pandas, NumPy, Matplotlib, seaborn, scikit-learn, statsmodels), Jupyter Notebook
+
+**Methods / Metrics:** Exploratory Data Analysis (EDA), Correlation Analysis, Multiple Linear Regression, Regression Assumption Diagnostics, 5-Fold Cross-Validation, Model Comparison (Ridge, Lasso, Random Forest, Gradient Boosting), R², MAE, RMSE
 
 ---
 ## 📌 Case Overview
